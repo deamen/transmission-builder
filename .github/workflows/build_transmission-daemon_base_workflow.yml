@@ -23,7 +23,7 @@ jobs:
       - name: Install buildah
         run: |
           sudo apt-get update
-          sudo apt-get install -y buildah qemu-user-static
+          sudo apt-get install -y buildah qemu-user-binfmt
 
       - name: Build the transmission-daemon
         run: |
