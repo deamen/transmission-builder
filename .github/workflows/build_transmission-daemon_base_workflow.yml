@@ -13,7 +13,7 @@ jobs:
     runs-on: ${{ inputs.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
     env:
       working-directory: ./transmission-daemon
-      TRANSMISSION_VERSION: 4.0.5
+      TRANSMISSION_VERSION: 4.1.4
     defaults:
       run:
         working-directory: ${{ env.working-directory }}
