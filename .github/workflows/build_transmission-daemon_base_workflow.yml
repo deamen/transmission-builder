@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       working-directory: ./transmission-daemon
-      TRANSMISSION_VERSION: 4.0.5
+      TRANSMISSION_VERSION: 4.1.4
     defaults:
       run:
         working-directory: ${{ env.working-directory }}
