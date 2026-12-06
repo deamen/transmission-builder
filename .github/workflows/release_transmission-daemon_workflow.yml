@@ -21,7 +21,7 @@ jobs:
       matrix:
         arch: [amd64, arm64]
     env:
-      TRANSMISSION_VERSION: 4.0.5
+      TRANSMISSION_VERSION: 4.1.4
     steps:
       # Checkout the repository, this is needed for 'gh' to work
       - uses: actions/checkout@v4.1.6
