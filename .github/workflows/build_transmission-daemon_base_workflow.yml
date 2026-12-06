@@ -9,7 +9,8 @@ on:
 
 jobs:
   build-transmission-daemon:
-    runs-on: ubuntu-latest
+    # Native arm64 runner, so no qemu emulation.
+    runs-on: ${{ inputs.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
     env:
       working-directory: ./transmission-daemon
       TRANSMISSION_VERSION: 4.0.5
@@ -23,7 +24,7 @@ jobs:
       - name: Install buildah
         run: |
           sudo apt-get update
-          sudo apt-get install -y buildah qemu-user-static
+          sudo apt-get install -y buildah
 
       - name: Build the transmission-daemon
         run: |
